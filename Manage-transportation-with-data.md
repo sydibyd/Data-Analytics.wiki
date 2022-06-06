@@ -1,6 +1,4 @@
 ## List the transportation related data models and standards
----- ---- ---- ---- ---- ---- ---- ---- ---- ----
-
 ---- ---- ---- ---- ----
 **TRANSMODEL** 
 https://www.transmodel-cen.eu/transmodel-at-a-glance/
